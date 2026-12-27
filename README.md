@@ -3,6 +3,10 @@
 - [Release Notes](./CHANGELOG.md)
 - [Project structure](./STRUCTURE.md)
 
+## Optional Polygon funding
+
+Set `REACT_APP_POLYGON_USDC_FUNDING=bitpont` at build time to add a separate FAQ on the receive screen. This is off by default. It requires Polygon mainnet and the built-in native USDC contract. The links open Bitpont without an address or amount. Bitpont can earn route fees. The wallet does not start a transaction or change providers.
+
 ## Quick start
 
 1. Install dependencies:
